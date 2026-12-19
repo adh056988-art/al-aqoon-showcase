@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="نافذة بيضاء">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#CFE0FF"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4B8DFF"/>
+      <stop offset="1" stop-color="#0B3B8C"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE9FF"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.1  0 0 0 0 0.25  0 0 0 0 0.55  0 0 0 0.10 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/>
+  <circle cx="660" cy="120" r="240" fill="#2F78FF" opacity="0.14"/>
+  <circle cx="90" cy="900" r="260" fill="#2F78FF" opacity="0.12"/>
+  <g transform="rotate(-4 400 420)">
+    <rect x="120" y="170" width="560" height="500" rx="26" fill="#0B2A5B" opacity="0.12" transform="translate(14 18)"/>
+    <rect x="120" y="170" width="560" height="500" rx="26" fill="url(#frame)"/>
+    <rect x="164" y="214" width="472" height="412" rx="12" fill="url(#glass)"/>
+    <rect x="388" y="214" width="18" height="412" fill="url(#frame)"/>
+    <rect x="164" y="410" width="472" height="18" fill="url(#frame)"/>
+    <path d="M176 226 L352 226 L300 614 L176 614 Z" fill="#FFFFFF" opacity="0.55"/>
+    <path d="M420 226 L470 226 L520 614 L474 614 Z" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="104" y="664" width="592" height="26" rx="13" fill="#0B3B8C"/>
+  </g>
+  <g transform="rotate(5 640 860)">
+    <rect x="520" y="740" width="360" height="300" rx="20" fill="url(#frame)" opacity="0.9"/>
+    <rect x="548" y="768" width="304" height="244" rx="10" fill="url(#glass)"/>
+    <rect x="692" y="768" width="14" height="244" fill="url(#frame)"/>
+  </g>
+  <polygon points="0,0 320,0 120,1000 0,1000" fill="#0B3B8C" opacity="0.06"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity="0.6"/>
+</svg>
