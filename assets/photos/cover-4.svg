@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="حكاية ممر">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7FAFF"/>
+      <stop offset="1" stop-color="#BFD6FF"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F78FF"/>
+      <stop offset="1" stop-color="#0B3B8C"/>
+    </linearGradient>
+    <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B2A5B"/>
+      <stop offset="1" stop-color="#1354E8"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.1  0 0 0 0 0.25  0 0 0 0 0.55  0 0 0 0.10 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="400" cy="360" r="300" fill="#2F78FF" opacity="0.16"/>
+  <rect x="0" y="560" width="800" height="440" fill="url(#wall)"/>
+  <polygon points="0,560 800,560 800,1000 0,1000" fill="url(#depth)" opacity="0.35"/>
+  <g fill="#F4F8FF">
+    <path d="M96 560 V380 A104 104 0 0 1 304 380 V560 Z"/>
+    <path d="M330 560 V420 A70 70 0 0 1 470 420 V560 Z" opacity="0.82"/>
+    <path d="M520 560 V450 A48 48 0 0 1 616 450 V560 Z" opacity="0.64"/>
+  </g>
+  <g fill="#2F78FF" opacity="0.85">
+    <path d="M96 560 V380 A104 104 0 0 1 200 284 V560 Z" opacity="0.25"/>
+    <rect x="60" y="548" width="680" height="22" rx="11" fill="#0B2A5B" opacity="0.35"/>
+  </g>
+  <polygon points="140,620 300,620 220,1000 20,1000" fill="#FFFFFF" opacity="0.18"/>
+  <polygon points="360,620 460,620 440,1000 330,1000" fill="#FFFFFF" opacity="0.12"/>
+  <polygon points="540,620 620,620 680,1000 590,1000" fill="#FFFFFF" opacity="0.10"/>
+  <circle cx="660" cy="180" r="46" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="660" cy="180" r="110" fill="#FFFFFF" opacity="0.22"/>
+  <rect width="800" height="1000" filter="url(#grain)" opacity="0.6"/>
+</svg>
