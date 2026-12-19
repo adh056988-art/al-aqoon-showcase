@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="ظل وارتياح">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#DCEAFF"/>
+      <stop offset="1" stop-color="#8FB8FF"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9CC6FF"/>
+      <stop offset="1" stop-color="#F4F9FF"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123C86"/>
+      <stop offset="1" stop-color="#061A3C"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7FB2FF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.1  0 0 0 0 0.25  0 0 0 0 0.55  0 0 0 0.10 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+
+  <rect x="420" y="0" width="380" height="640" fill="url(#sky)"/>
+  <g fill="#1354E8">
+    <rect x="420" y="0" width="380" height="16"/>
+    <rect x="420" y="624" width="380" height="16"/>
+    <rect x="420" y="0" width="16" height="640"/>
+    <rect x="606" y="0" width="14" height="640"/>
+    <rect x="420" y="306" width="380" height="14"/>
+  </g>
+  <path d="M434 20 L520 20 L470 620 L434 620 Z" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M630 20 L700 20 L660 620 L640 620 Z" fill="#FFFFFF" opacity="0.35"/>
+
+  <rect x="0" y="0" width="420" height="640" fill="#F4F8FF" opacity="0.55"/>
+  <rect x="250" y="70" width="120" height="110" rx="10" fill="#FFFFFF" opacity="0.65"/>
+
+  <polygon points="420,0 800,0 800,1000 300,1000" fill="#FFFFFF" opacity="0.28"/>
+  <polygon points="606,0 800,0 800,1000 520,1000" fill="#FFFFFF" opacity="0.22"/>
+
+  <g>
+    <path d="M150 1000 Q160 800 300 770 Q430 800 450 1000 Z" fill="url(#body)"/>
+    <path d="M290 720 L300 790 Q340 810 380 780 L382 710 Z" fill="#0B2A5B"/>
+    <g transform="rotate(-14 340 600)">
+      <path d="M250 560 Q250 450 340 440 Q440 440 446 550 Q450 640 400 690 Q370 720 330 716 Q270 705 256 640 Z" fill="url(#body)"/>
+      <path d="M246 590 Q232 500 280 448 Q340 410 410 440 Q456 470 452 560 Q430 520 390 512 Q320 500 288 540 Q264 566 262 606 Z" fill="#061A3C"/>
+      <path d="M300 452 Q420 440 446 550 Q450 620 414 670 Q440 610 432 550 Q416 492 360 478 Q328 470 300 452 Z" fill="url(#rim)"/>
+    </g>
+    <path d="M286 792 Q340 828 396 790 L420 816 Q340 860 264 814 Z" fill="#2F78FF" opacity="0.75"/>
+  </g>
+
+  <circle cx="640" cy="210" r="190" fill="#FFFFFF" opacity="0.4"/>
+
+  <rect width="800" height="1000" filter="url(#grain)" opacity="0.6"/>
+</svg>
