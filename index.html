@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>العقون — UI Showcase · 16:9</title>
+  <meta name="description" content="لوحة عرض واجهة شخصية بأسلوب أزرق وأبيض: نبذة، صور، أرشيف، ورمز QR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="viewport">
+    <main class="stage play" id="stage" dir="ltr" aria-label="العقون — واجهة شخصية">
+
+      <!-- background decor -->
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="blob blob-a" aria-hidden="true"></div>
+      <div class="blob blob-b" aria-hidden="true"></div>
+      <div class="blob blob-c" aria-hidden="true"></div>
+      <div class="ring ring-a" aria-hidden="true"></div>
+      <div class="ring ring-b" aria-hidden="true"></div>
+      <div class="ring ring-c" aria-hidden="true"></div>
+
+      <div class="shell">
+
+        <!-- ============ HEADER ============ -->
+        <header class="top rise" style="--d:.05s">
+          <div class="brand">
+            <span class="brand-mark">ع</span>
+            <div class="brand-text">
+              <div class="brand-name">العقون</div>
+              <div class="brand-sub">UI&nbsp;SHOWCASE&nbsp;·&nbsp;2026</div>
+            </div>
+          </div>
+
+          <nav class="nav" aria-label="أقسام الواجهة">
+            <span>نبذة</span>
+            <span class="on">صور</span>
+            <span>أرشيف</span>
+          </nav>
+
+          <div class="top-meta">
+            <span class="pill"><i class="live-dot"></i>4K&nbsp;·&nbsp;16:9</span>
+            <span class="pill pill-soft">BLUE&nbsp;/&nbsp;WHITE</span>
+          </div>
+        </header>
+
+        <!-- ============ MAIN GRID ============ -->
+        <section class="main">
+
+          <!-- PHOTOS -->
+          <article class="card photos rise" style="--d:.18s">
+            <div class="card-head">
+              <h2 class="card-title">صور <small>PHOTOS</small></h2>
+              <span class="card-meta">ألبوم مختار · 48 صورة</span>
+            </div>
+            <div class="gallery">
+              <figure class="tile" style="--td:.32s; --kd:-2s">
+                <img src="assets/photos/cover-1.svg" alt="رسم توضيحي لضوء الصف والمقاعد">
+                <span class="tile-tag">2026</span>
+                <figcaption class="tile-cap"><b>ضوء الصف</b><span>لحظات لا تتكرر</span></figcaption>
+              </figure>
+              <figure class="tile" style="--td:.4s; --kd:-6s">
+                <img src="assets/photos/cover-2.svg" alt="رسم توضيحي لظل شخص أمام نافذة">
+                <span class="tile-tag">2026</span>
+                <figcaption class="tile-cap"><b>ظل وارتياح</b><span>هدوء بعد الظهر</span></figcaption>
+              </figure>
+              <figure class="tile" style="--td:.48s; --kd:-9s">
+                <img src="assets/photos/cover-3.svg" alt="رسم هندسي بنوافذ زرقاء وبيضاء">
+                <span class="tile-tag">2025</span>
+                <figcaption class="tile-cap"><b>نافذة بيضاء</b><span>ضوء على جدار</span></figcaption>
+              </figure>
+              <figure class="tile" style="--td:.56s; --kd:-4s">
+                <img src="assets/photos/cover-4.svg" alt="رسم هندسي لأقواس وممر أزرق">
+                <span class="tile-tag">2025</span>
+                <figcaption class="tile-cap"><b>حكاية ممر</b><span>خطوط تهدي الطريق</span></figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- QR — frosted glass center card -->
+          <article class="card qr-card rise" style="--d:.28s">
+            <span class="float-badge badge-a">EST.&nbsp;2024</span>
+            <span class="float-badge badge-b">UI&nbsp;·&nbsp;UX</span>
+
+            <div class="qr-halo" aria-hidden="true"></div>
+            <div class="qr-disc" aria-hidden="true"></div>
+
+            <div class="qr-label">
+              <i class="live-dot"></i>
+              <span>امسح الرمز</span>
+              <em>SCAN&nbsp;TO&nbsp;EXPLORE</em>
+            </div>
+
+            <div class="qr-float">
+              <div class="qr-box">
+                <span class="corner c-tl" aria-hidden="true"></span>
+                <span class="corner c-tr" aria-hidden="true"></span>
+                <span class="corner c-bl" aria-hidden="true"></span>
+                <span class="corner c-br" aria-hidden="true"></span>
+                <div id="qr" role="img" aria-label="رمز QR يفتح حساب العقون على GitHub"></div>
+              </div>
+            </div>
+
+            <div class="qr-copy">
+              <h3>كل الروابط في مكان واحد</h3>
+              <p>GitHub · الصور · الأرشيف</p>
+            </div>
+
+            <div class="qr-chips">
+              <span class="chip chip-solid">GitHub&nbsp;↗</span>
+              <span class="chip">الصور</span>
+              <span class="chip">الأرشيف</span>
+            </div>
+          </article>
+
+          <!-- SIDE: HERO + ABOUT -->
+          <div class="side">
+            <article class="card hero rise" style="--d:.12s">
+              <div class="hero-glow" aria-hidden="true"></div>
+              <div class="hero-top">
+                <div class="avatar" aria-hidden="true">
+                  ع
+                  <span class="avatar-badge"></span>
+                </div>
+                <div class="hero-info">
+                  <span class="eyebrow">PROFILE&nbsp;·&nbsp;الملف الشخصي</span>
+                  <h1>العقون</h1>
+                  <div class="role">صانع محتوى ومصمم واجهات</div>
+                  <div class="handle">@al-aqoon&nbsp;·&nbsp;adh056988-art</div>
+                </div>
+              </div>
+
+              <div class="hero-stats">
+                <div class="stat"><b>48</b><span>صورة</span></div>
+                <div class="stat"><b>12</b><span>لوحة</span></div>
+                <div class="stat"><b>06</b><span>أعوام</span></div>
+              </div>
+
+              <div class="hero-cta">
+                <a class="btn btn-primary" href="https://github.com/adh056988-art" target="_blank" rel="noopener">تابع الرحلة <span class="arrow">↗</span></a>
+                <a class="btn btn-ghost" href="https://github.com/adh056988-art" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </article>
+
+            <article class="card about rise" style="--d:.36s">
+              <div class="about-head">
+                <span class="eyebrow">ABOUT&nbsp;·&nbsp;نبذة</span>
+                <h2>أهلاً، أنا العقون.</h2>
+              </div>
+              <p>أصمم واجهات هادئة وأوثّق اللحظات التي تستحق البقاء. هنا تجتمع أعمالي وصوري ومحطات رحلتي في مكان واحد.</p>
+              <div class="about-tags">
+                <span class="chip">تصميم واجهات</span>
+                <span class="chip">محتوى بصري</span>
+                <span class="chip">أرشيف شخصي</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ============ ARCHIVE ============ -->
+        <article class="card archive rise" style="--d:.5s">
+          <div class="card-head">
+            <h2 class="card-title">أرشيف <small>ARCHIVE</small></h2>
+            <span class="card-meta">محطات في الرحلة · ٢٠٢٣ — ٢٠٢٦</span>
+          </div>
+          <div class="timeline">
+            <span class="rail" aria-hidden="true"></span>
+
+            <div class="tl-item" style="--td:.62s">
+              <span class="node"></span>
+              <div class="tl-card">
+                <b class="tl-year">2023</b>
+                <h3>البداية</h3>
+                <p>أول تجربة في التصميم وأول لوحة رقمية.</p>
+              </div>
+            </div>
+            <div class="tl-item" style="--td:.7s">
+              <span class="node"></span>
+              <div class="tl-card">
+                <b class="tl-year">2024</b>
+                <h3>أول أرشيف</h3>
+                <p>جمع الصور والأعمال في مكان واحد.</p>
+              </div>
+            </div>
+            <div class="tl-item" style="--td:.78s">
+              <span class="node"></span>
+              <div class="tl-card">
+                <b class="tl-year">2025</b>
+                <h3>هوية بيضاء</h3>
+                <p>تحويل الأسلوب إلى الأزرق والأبيض.</p>
+              </div>
+            </div>
+            <div class="tl-item" style="--td:.86s">
+              <span class="node"></span>
+              <div class="tl-card tl-now">
+                <b class="tl-year">2026</b>
+                <h3>العقون اليوم</h3>
+                <p>واجهة شخصية كاملة بأسلوب حديث.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
